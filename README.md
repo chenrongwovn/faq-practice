@@ -1,1 +1,1 @@
-# faq-practice
+# 翻訳Now FAQ
